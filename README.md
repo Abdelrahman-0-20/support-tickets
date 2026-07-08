@@ -1,4 +1,4 @@
-# 🎫 Support tickets template
+#  Support tickets template
 
 A simple Streamlit app showing an internal tool that lets you create, manage, and visualize support tickets. 
 
