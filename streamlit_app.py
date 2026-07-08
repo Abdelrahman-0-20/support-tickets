@@ -7,8 +7,8 @@ import pandas as pd
 import streamlit as st
 
 # Show app title and description.
-st.set_page_config(page_title="Support tickets", page_icon="🎫")
-st.title("🎫 Support tickets")
+st.set_page_config(page_title="Support tickets", page_icon="")
+st.title(" Support tickets")
 st.write(
     """
     This app shows how you can build an internal tool in Streamlit. Here, we are 
@@ -104,7 +104,7 @@ st.write(f"Number of tickets: `{len(st.session_state.df)}`")
 st.info(
     "You can edit the tickets by double clicking on a cell. Note how the plots below "
     "update automatically! You can also sort the table by clicking on the column headers.",
-    icon="✍️",
+    icon="",
 )
 
 # Show the tickets dataframe with `st.data_editor`. This lets the user edit the table
